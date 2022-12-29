@@ -1,7 +1,7 @@
 INTERACTIVE TOY
 1.PROBLEM DEFINATION
 |SR.NO|QUESTIONS|ANSWERS|OBJECTIVES/FUNCTIONS/CONSTRAINTS|
-|-----|---------|-------|--------|----------|-----------|
+|-----|---------|-------|--------------------------------|
 |01|What kind of toy do you need?|it must be an interactive toy|functions|
 |02|Whether it should be portable or non portable?|I would prefer portable one|objectives|
 |03|What should be the size of the toy?|it should be around 2ft*2ft*2ft|constraints|
